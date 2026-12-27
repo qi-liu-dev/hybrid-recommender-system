@@ -1,0 +1,35 @@
+# Course data and per-user results
+/data/
+/recbole_data/
+/candidates/
+/submissions/
+/train.csv
+/test.csv
+/item_meta.csv
+/sample_submission.csv
+
+# Checkpoints and logs
+/saved_clean/
+/saved/
+/log/
+/logs/
+/log_tensorboard/
+/runs/
+*.pth
+*.pt
+*.ckpt
+*.log
+
+# Local environments and credentials
+.env
+.env.*
+.venv/
+venv/
+kaggle.json
+*.pem
+*.key
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+__MACOSX/
